@@ -21,7 +21,7 @@ He builds the thesis on four sub-argument pillars, used in varying combination:
 - **P3 Constitutional** — the income tax is an *excise on a privilege*; labor and property are rights and cannot be taxed directly without apportionment.
 - **P4 Jurisdiction/enforcement** — "state"/"United States" mean D.C./territories; the IRS enforces by bluff, hidden Treasury Decisions, and computer presumptions.
 
-The 12 new videos add no fifth pillar — every claim in them slots into one of the same four — but they supply the clearest statement yet of the mechanics behind P1/P2: the "[withholding agent](https://www.law.cornell.edu/uscode/text/26/7701)" chain (rows 5596, 5599, 5600, 5602, 5608, 5610, 5612) and, for the first time across the whole corpus, **the complete numbered list of the "Treasury Decisions restricting Form 1040" claim** (row 5612 — see Reinforcement, below).
+The 12 new videos add no fifth pillar — every claim in them slots into one of the same four — but they supply the clearest statement yet of the mechanics behind P1/P2: the "[withholding agent](https://www.law.cornell.edu/uscode/text/26/7701)" chain (rows 5596, 5599, 5600, 5602, 5608, 5610, 5612) and, for the first time across the whole corpus, **the complete numbered list of the "Treasury Decisions restricting [Form 1040](https://www.irs.gov/forms-pubs/about-form-1040)" claim** (row 5612 — see Reinforcement, below).
 
 ---
 
@@ -83,7 +83,7 @@ Row 5602 invokes [*Gould v. Gould*](https://supreme.justia.com/cases/federal/us/
 Row 5600's stated conclusion is absolute: "in all of U.S. income tax law, zero forms are required of a U.S. citizen... None. Zip. Nada." His own worked example in the *same video* — an investment firm and a law firm, both ordinary domestic entities — requires them to furnish [W-9](https://www.irs.gov/forms-pubs/about-form-w-9)s, withhold, and file precisely because they're "in the pipeline" handling someone else's foreign-connected income. He never cleanly separates "no forms are imposed on *your own* domestic income" from "forms are still required of you as an intermediary," and the absolute "zero" framing papers over that distinction.
 
 **13. One self-corrected arithmetic slip, one real cross-video date drift. [Low]**
-Row 5608 says a withholding-authority search has run "since 1942... 32 years have passed" (→ pointing to roughly 1974), in the same video that otherwise uses "111 years since 1913" for the identical Form-1040/TD timeline — the two counts don't resolve to the same baseline and the discrepancy is never addressed. Separately, row 5612 says "110 years" where rows 5608 and 5610 (recorded the same week, on the same 1913 baseline) say "111" — trivial on its own, but repeats the project's broader observation that Champion's elapsed-time figures drift slightly from video to video even when the underlying date (1913) is fixed.
+Row 5608 says a withholding-authority search has run "since 1942... 32 years have passed" (→ pointing to roughly 1974), in the same video that otherwise uses "111 years since 1913" for the identical Form-[1040](https://www.irs.gov/forms-pubs/about-form-1040)/TD timeline — the two counts don't resolve to the same baseline and the discrepancy is never addressed. Separately, row 5612 says "110 years" where rows 5608 and 5610 (recorded the same week, on the same 1913 baseline) say "111" — trivial on its own, but repeats the project's broader observation that Champion's elapsed-time figures drift slightly from video to video even when the underlying date (1913) is fixed.
 
 ---
 

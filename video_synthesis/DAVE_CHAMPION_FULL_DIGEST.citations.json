@@ -2,9 +2,9 @@
  "schema": 1,
  "file": "DAVE_CHAMPION_FULL_DIGEST.md",
  "project": "dave_champion",
- "generated": "2026-11-27",
- "register_version": "b63d365",
- "doc_sha256": "acba21de37c2f65eb91b8fa96cd3bf513cdb777df507a7e3d7e81e885f3121ef",
+ "generated": "2026-11-28",
+ "register_version": "2aced95",
+ "doc_sha256": "8c6136a947638f4a3edd2e3507a0d070841610a5453b3bb6a62c0b1be995a0a6",
  "links": [
   {
    "record": "act.federal-reserve-act",
@@ -81,7 +81,7 @@
    "category": "irs_forms",
    "url": "https://www.irs.gov/forms-pubs/about-form-1040",
    "record_hash": "56ab8ffa03a9",
-   "count": 4,
+   "count": 6,
    "texts": [
     "1040",
     "Form 1040"

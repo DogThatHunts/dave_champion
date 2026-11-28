@@ -2,9 +2,9 @@
  "schema": 1,
  "file": "DAVE_CHAMPION_TAX_SYNTHESIS.md",
  "project": "dave_champion",
- "generated": "2026-11-23",
- "register_version": "7f5a178",
- "doc_sha256": "f190a27eb3794e3f92f014daf9c2ba687db18b40ddbf34c3bf37b2485c8f8700",
+ "generated": "2026-11-28",
+ "register_version": "2aced95",
+ "doc_sha256": "c218a04f49f12ad66990d547fb4f81c35e0245e98ae3f7d6bef0018622990fa3",
  "links": [
   {
    "record": "case.charles-c-steward-machine-co-v-davis-1937",
@@ -63,7 +63,7 @@
    "category": "irs_forms",
    "url": "https://www.irs.gov/forms-pubs/about-form-w-9",
    "record_hash": "c6fa0ab5c445",
-   "count": 3,
+   "count": 4,
    "texts": [
     "W-9"
    ]
