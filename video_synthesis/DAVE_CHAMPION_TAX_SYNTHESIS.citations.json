@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "file": "DAVE_CHAMPION_TAX_SYNTHESIS.md",
+ "project": "dave_champion",
+ "generated": "2026-11-23",
+ "register_version": "7f5a178",
+ "doc_sha256": "f190a27eb3794e3f92f014daf9c2ba687db18b40ddbf34c3bf37b2485c8f8700",
+ "links": [
+  {
+   "record": "case.charles-c-steward-machine-co-v-davis-1937",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/301/548/",
+   "record_hash": "cb35339f7a87",
+   "count": 1,
+   "texts": [
+    "*Stewart Machine*"
+   ]
+  },
+  {
+   "record": "case.moore-v-united-states",
+   "category": "cases",
+   "url": "https://www.law.cornell.edu/supremecourt/text/22-800",
+   "record_hash": "d5f6f9c57ea0",
+   "count": 2,
+   "texts": [
+    "*Moore v. United States*",
+    "Moore v. United States"
+   ]
+  },
+  {
+   "record": "form.1040",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-1040",
+   "record_hash": "56ab8ffa03a9",
+   "count": 4,
+   "texts": [
+    "1040",
+    "Form 1040"
+   ]
+  },
+  {
+   "record": "form.1099",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-1099",
+   "record_hash": "13708d3e483b",
+   "count": 1,
+   "texts": [
+    "1099"
+   ]
+  },
+  {
+   "record": "form.w-4",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-w-4",
+   "record_hash": "d173ce281d52",
+   "count": 2,
+   "texts": [
+    "W-4"
+   ]
+  },
+  {
+   "record": "form.w-9",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-w-9",
+   "record_hash": "c6fa0ab5c445",
+   "count": 3,
+   "texts": [
+    "W-9"
+   ]
+  },
+  {
+   "record": "usc.26.3401",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/26/3401",
+   "record_hash": "630b9785a0e4",
+   "count": 1,
+   "texts": [
+    "§3401(c)"
+   ]
+  },
+  {
+   "record": "usc.26.3402",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/26/3402",
+   "record_hash": "04099d8ab78f",
+   "count": 2,
+   "texts": [
+    "§3402"
+   ]
+  },
+  {
+   "record": "usc.26.861",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/26/861",
+   "record_hash": "a41629ada1ed",
+   "count": 1,
+   "texts": [
+    "§861"
+   ]
+  }
+ ]
+}
