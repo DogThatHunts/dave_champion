@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "file": "DAVE_CHAMPION_FULL_DIGEST.md",
+ "project": "dave_champion",
+ "generated": "2026-11-27",
+ "register_version": "b63d365",
+ "doc_sha256": "acba21de37c2f65eb91b8fa96cd3bf513cdb777df507a7e3d7e81e885f3121ef",
+ "links": [
+  {
+   "record": "act.federal-reserve-act",
+   "category": "acts_of_congress",
+   "url": "https://www.federalreserve.gov/aboutthefed/fract.htm",
+   "record_hash": "a3b5a60bb9f0",
+   "count": 2,
+   "texts": [
+    "Federal Reserve Act"
+   ]
+  },
+  {
+   "record": "case.charles-c-steward-machine-co-v-davis-1937",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/301/548/",
+   "record_hash": "cb35339f7a87",
+   "count": 1,
+   "texts": [
+    "*Stewart Machine*"
+   ]
+  },
+  {
+   "record": "case.gould-v-gould-1917",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/245/151/",
+   "record_hash": "db04f410db7c",
+   "count": 1,
+   "texts": [
+    "*Gould v. Gould*"
+   ]
+  },
+  {
+   "record": "case.moore-v-united-states",
+   "category": "cases",
+   "url": "https://www.law.cornell.edu/supremecourt/text/22-800",
+   "record_hash": "d5f6f9c57ea0",
+   "count": 1,
+   "texts": [
+    "*Moore v. United States*"
+   ]
+  },
+  {
+   "record": "cfr.26.1.1-1-a",
+   "category": "cfr_sections",
+   "url": "https://www.law.cornell.edu/cfr/text/26/1.1-1",
+   "record_hash": "90e83abe3b25",
+   "count": 1,
+   "texts": [
+    "§1.1-1"
+   ]
+  },
+  {
+   "record": "cfr.26.1.1441-1",
+   "category": "cfr_sections",
+   "url": "https://www.law.cornell.edu/cfr/text/26/1.1441-1",
+   "record_hash": "bc9dd092e8f8",
+   "count": 1,
+   "texts": [
+    "§1.1441-1(c)(16)"
+   ]
+  },
+  {
+   "record": "cfr.title-26",
+   "category": "cfr_sections",
+   "url": "https://www.law.cornell.edu/cfr/text/26",
+   "record_hash": "bd0417c97577",
+   "count": 3,
+   "texts": [
+    "26 CFR"
+   ]
+  },
+  {
+   "record": "form.1040",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-1040",
+   "record_hash": "56ab8ffa03a9",
+   "count": 4,
+   "texts": [
+    "1040",
+    "Form 1040"
+   ]
+  },
+  {
+   "record": "form.1099",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-1099",
+   "record_hash": "13708d3e483b",
+   "count": 1,
+   "texts": [
+    "1099"
+   ]
+  },
+  {
+   "record": "form.w-4",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-w-4",
+   "record_hash": "d173ce281d52",
+   "count": 1,
+   "texts": [
+    "W-4"
+   ]
+  },
+  {
+   "record": "form.w-9",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-w-9",
+   "record_hash": "c6fa0ab5c445",
+   "count": 4,
+   "texts": [
+    "W-9",
+    "Form W-9"
+   ]
+  },
+  {
+   "record": "td.1928",
+   "category": "treasury_decisions",
+   "url": "https://dogthathunts.github.io/treasury-decisions/td/1928/",
+   "record_hash": "d9de5eb9022a",
+   "count": 2,
+   "texts": [
+    "T.D. 1928",
+    "1928"
+   ]
+  },
+  {
+   "record": "td.2313",
+   "category": "treasury_decisions",
+   "url": "https://dogthathunts.github.io/treasury-decisions/td/2313/",
+   "record_hash": "12eef967d19d",
+   "count": 2,
+   "texts": [
+    "T.D. 2313",
+    "2313"
+   ]
+  },
+  {
+   "record": "td.2401",
+   "category": "treasury_decisions",
+   "url": "https://dogthathunts.github.io/treasury-decisions/td/2401/",
+   "record_hash": "5728cafe7a76",
+   "count": 2,
+   "texts": [
+    "T.D. 2401",
+    "2401"
+   ]
+  },
+  {
+   "record": "td.2815",
+   "category": "treasury_decisions",
+   "url": "https://dogthathunts.github.io/treasury-decisions/td/2815/",
+   "record_hash": "b65002766b88",
+   "count": 2,
+   "texts": [
+    "T.D. 2815",
+    "2815"
+   ]
+  },
+  {
+   "record": "td.2988",
+   "category": "treasury_decisions",
+   "url": "https://dogthathunts.github.io/treasury-decisions/td/2988/",
+   "record_hash": "97039c4f329a",
+   "count": 2,
+   "texts": [
+    "T.D. 2988",
+    "2988"
+   ]
+  },
+  {
+   "record": "td.6500",
+   "category": "treasury_decisions",
+   "url": "https://dogthathunts.github.io/treasury-decisions/td/6500/",
+   "record_hash": "1615e5fa27ac",
+   "count": 2,
+   "texts": [
+    "T.D. 6500",
+    "6500"
+   ]
+  },
+  {
+   "record": "usc.26.1",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/26/1",
+   "record_hash": "216c8e34ebab",
+   "count": 2,
+   "texts": [
+    "§1"
+   ]
+  },
+  {
+   "record": "usc.26.3401",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/26/3401",
+   "record_hash": "630b9785a0e4",
+   "count": 4,
+   "texts": [
+    "§3401(c)"
+   ]
+  },
+  {
+   "record": "usc.26.3402",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/26/3402",
+   "record_hash": "04099d8ab78f",
+   "count": 4,
+   "texts": [
+    "§3402"
+   ]
+  },
+  {
+   "record": "usc.26.7701",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/26/7701",
+   "record_hash": "19fd39e8467a",
+   "count": 1,
+   "texts": [
+    "withholding agent"
+   ]
+  },
+  {
+   "record": "usc.26.861",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/26/861",
+   "record_hash": "a41629ada1ed",
+   "count": 1,
+   "texts": [
+    "§861"
+   ]
+  }
+ ]
+}
