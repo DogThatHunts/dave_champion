@@ -14,3 +14,6 @@ __pycache__/
 
 # local editor/agent settings
 **/settings.local.json
+
+# built pages (published in transcript-summaries; tools/build_digest.py)
+build/

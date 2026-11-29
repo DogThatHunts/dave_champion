@@ -3,8 +3,8 @@
  "file": "DAVE_CHAMPION_FULL_DIGEST.md",
  "project": "dave_champion",
  "generated": "2026-11-28",
- "register_version": "2aced95",
- "doc_sha256": "8c6136a947638f4a3edd2e3507a0d070841610a5453b3bb6a62c0b1be995a0a6",
+ "register_version": "1ef537d",
+ "doc_sha256": "de763c9c1635a12342fa1cb705c261633ce0672cc31ba994c38bc41a92936a5f",
  "links": [
   {
    "record": "act.federal-reserve-act",
@@ -14,26 +14,6 @@
    "count": 2,
    "texts": [
     "Federal Reserve Act"
-   ]
-  },
-  {
-   "record": "case.charles-c-steward-machine-co-v-davis-1937",
-   "category": "cases",
-   "url": "https://supreme.justia.com/cases/federal/us/301/548/",
-   "record_hash": "cb35339f7a87",
-   "count": 1,
-   "texts": [
-    "*Stewart Machine*"
-   ]
-  },
-  {
-   "record": "case.gould-v-gould-1917",
-   "category": "cases",
-   "url": "https://supreme.justia.com/cases/federal/us/245/151/",
-   "record_hash": "db04f410db7c",
-   "count": 1,
-   "texts": [
-    "*Gould v. Gould*"
    ]
   },
   {
