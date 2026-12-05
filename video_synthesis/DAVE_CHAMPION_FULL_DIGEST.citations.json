@@ -2,9 +2,9 @@
  "schema": 1,
  "file": "DAVE_CHAMPION_FULL_DIGEST.md",
  "project": "dave_champion",
- "generated": "2026-11-28",
- "register_version": "1ef537d",
- "doc_sha256": "de763c9c1635a12342fa1cb705c261633ce0672cc31ba994c38bc41a92936a5f",
+ "generated": "2026-12-05",
+ "register_version": "28fbcad",
+ "doc_sha256": "b5abcf85b8616d286d8f601b8d7c1a6bc8a99f67d07f46400860882ce97bc435",
  "links": [
   {
    "record": "act.federal-reserve-act",
@@ -14,6 +14,16 @@
    "count": 2,
    "texts": [
     "Federal Reserve Act"
+   ]
+  },
+  {
+   "record": "act.paperwork-reduction-act-of-1995",
+   "category": "acts_of_congress",
+   "url": "https://www.govinfo.gov/app/details/PLAW-104publ13",
+   "record_hash": "962f5e7b55c6",
+   "count": 1,
+   "texts": [
+    "the Paperwork Reduction Act"
    ]
   },
   {
@@ -61,10 +71,20 @@
    "category": "irs_forms",
    "url": "https://www.irs.gov/forms-pubs/about-form-1040",
    "record_hash": "56ab8ffa03a9",
-   "count": 6,
+   "count": 10,
    "texts": [
     "1040",
     "Form 1040"
+   ]
+  },
+  {
+   "record": "form.1040-nr",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-1040-nr",
+   "record_hash": "d66e8716c904",
+   "count": 1,
+   "texts": [
+    "Form 1040-NR"
    ]
   },
   {
@@ -82,7 +102,7 @@
    "category": "irs_forms",
    "url": "https://www.irs.gov/forms-pubs/about-form-w-4",
    "record_hash": "d173ce281d52",
-   "count": 1,
+   "count": 6,
    "texts": [
     "W-4"
    ]
@@ -179,7 +199,7 @@
    "category": "usc_sections",
    "url": "https://www.law.cornell.edu/uscode/text/26/3401",
    "record_hash": "630b9785a0e4",
-   "count": 4,
+   "count": 5,
    "texts": [
     "§3401(c)"
    ]
