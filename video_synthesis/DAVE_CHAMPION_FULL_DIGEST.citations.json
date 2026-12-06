@@ -2,9 +2,9 @@
  "schema": 1,
  "file": "DAVE_CHAMPION_FULL_DIGEST.md",
  "project": "dave_champion",
- "generated": "2026-12-05",
- "register_version": "28fbcad",
- "doc_sha256": "b5abcf85b8616d286d8f601b8d7c1a6bc8a99f67d07f46400860882ce97bc435",
+ "generated": "2026-12-06",
+ "register_version": "549dead",
+ "doc_sha256": "54d072301fc0eb3721ae5c705399e2e73345d43fc291cab968e9ebbb4f853d3d",
  "links": [
   {
    "record": "act.federal-reserve-act",
