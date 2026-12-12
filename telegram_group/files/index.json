@@ -1,0 +1,625 @@
+{
+ "categories": {
+  "01-case-law": "Case law",
+  "01-case-law/income-tax-16th-amendment": "Income tax and the 16th Amendment",
+  "01-case-law/jurisdiction-citizenship-territories": "Jurisdiction, citizenship, territories",
+  "01-case-law/liberty-contract-licensing": "Liberty, contract, licensing",
+  "01-case-law/statutory-construction": "Statutory construction",
+  "01-case-law/appointments-clause": "Appointments Clause",
+  "01-case-law/adjustment-of-status-denied": "Adjustment of status (denied)",
+  "01-case-law/wentland-dismissal-order": "Wentland dismissal order",
+  "02-treasury-and-irs": "Treasury and IRS",
+  "02-treasury-and-irs/treasury-decisions": "Treasury Decisions",
+  "02-treasury-and-irs/forms": "IRS forms",
+  "02-treasury-and-irs/federal-register": "Federal Register",
+  "03-books-and-compilations": "Books and compilations",
+  "04-research-papers": "Research papers",
+  "05-templates-and-scripts": "Templates and scripts",
+  "06-spreadsheets": "Spreadsheets"
+ },
+ "files": [
+  {
+   "path": "01-case-law/adjustment-of-status-denied/li-v-chertoff-adjustment-of-status-denied.pdf",
+   "category": "01-case-law/adjustment-of-status-denied",
+   "title": "Li v. Chertoff (D. Neb. 2007)",
+   "description": "8:07-cv-00050. Adjustment of status; relief denied.",
+   "note": "",
+   "bytes": 135674,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/appointments-clause/ortiz-v-us-2018.pdf",
+   "category": "01-case-law/appointments-clause",
+   "title": "Ortiz v. United States (2018)",
+   "description": "Slip opinion, October Term 2017.",
+   "note": "",
+   "bytes": 328596,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/brushaber-v-union-pacific-railroad-1916.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Brushaber v. Union Pacific Railroad Co. (1916)",
+   "description": "240 U.S. 1. The Sixteenth Amendment and the 1913 income tax.",
+   "note": "",
+   "bytes": 840466,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/gould-v-gould-1917.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Gould v. Gould (1917)",
+   "description": "245 U.S. 151. Construction of tax statutes.",
+   "note": "",
+   "bytes": 123456,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/guardian-trust-v-fisher-1906.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Guardian Trust Co. v. Fisher (1906)",
+   "description": "200 U.S. 57.",
+   "note": "",
+   "bytes": 623376,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/hooven-and-allison-v-evatt-1945.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Hooven & Allison Co. v. Evatt (1945)",
+   "description": "324 U.S. 652. State tax on imported goods; the Philippines.",
+   "note": "",
+   "bytes": 1358243,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/lucas-v-earl-1930.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Lucas v. Earl (1930)",
+   "description": "281 U.S. 111. Assignment of income.",
+   "note": "",
+   "bytes": 166712,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/madden-v-kentucky-1940.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Madden v. Kentucky (1940)",
+   "description": "309 U.S. 83. State tax; privileges of national citizenship.",
+   "note": "",
+   "bytes": 375965,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/moore-v-us-22-800-brief-in-opposition-2023.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Moore v. United States, No. 22-800 (2023)",
+   "description": "Brief for the United States in opposition to certiorari.",
+   "note": "",
+   "bytes": 294109,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/pollock-v-farmers-loan-and-trust-1895.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Pollock v. Farmers' Loan & Trust Co. (1895)",
+   "description": "157 U.S. 429; 158 U.S. 601. Direct-tax apportionment and the 1894 income tax.",
+   "note": "",
+   "bytes": 8475152,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/south-carolina-v-baker-1988.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "South Carolina v. Baker (1988)",
+   "description": "485 U.S. 505. Tax on state and local bonds.",
+   "note": "",
+   "bytes": 896459,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/southern-pacific-v-lowe-1918.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Southern Pacific Co. v. Lowe (1918)",
+   "description": "247 U.S. 330. Meaning of income under the 1913 Act.",
+   "note": "",
+   "bytes": 354276,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/spreckels-sugar-refining-v-mcclain-1904.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Spreckels Sugar Refining Co. v. McClain (1904)",
+   "description": "192 U.S. 397. Excise tax on the sugar refining business.",
+   "note": "",
+   "bytes": 728214,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/stanton-v-baltic-mining-1916.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Stanton v. Baltic Mining Co. (1916)",
+   "description": "240 U.S. 103. Companion to Brushaber.",
+   "note": "",
+   "bytes": 382654,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/income-tax-16th-amendment/taft-v-bowers-1929.pdf",
+   "category": "01-case-law/income-tax-16th-amendment",
+   "title": "Taft v. Bowers (1929)",
+   "description": "278 U.S. 470. Basis of gifted property.",
+   "note": "",
+   "bytes": 484890,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/jurisdiction-citizenship-territories/butchers-union-v-crescent-city-1883.pdf",
+   "category": "01-case-law/jurisdiction-citizenship-territories",
+   "title": "Butchers' Union Co. v. Crescent City Co. (1883)",
+   "description": "111 U.S. 746.",
+   "note": "",
+   "bytes": 769674,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/jurisdiction-citizenship-territories/downes-v-bidwell-1901.pdf",
+   "category": "01-case-law/jurisdiction-citizenship-territories",
+   "title": "Downes v. Bidwell (1901)",
+   "description": "182 U.S. 244. The Insular Cases; territories and the Constitution.",
+   "note": "",
+   "bytes": 5687163,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/jurisdiction-citizenship-territories/hale-v-henkel-1906.pdf",
+   "category": "01-case-law/jurisdiction-citizenship-territories",
+   "title": "Hale v. Henkel (1906)",
+   "description": "201 U.S. 43. Subpoenas, grand juries, corporations.",
+   "note": "",
+   "bytes": 1607071,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/jurisdiction-citizenship-territories/montello-salt-v-utah-1911.pdf",
+   "category": "01-case-law/jurisdiction-citizenship-territories",
+   "title": "Montello Salt Co. v. Utah (1911)",
+   "description": "221 U.S. 452.",
+   "note": "",
+   "bytes": 491344,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/jurisdiction-citizenship-territories/russello-v-us-1983.pdf",
+   "category": "01-case-law/jurisdiction-citizenship-territories",
+   "title": "Russello v. United States (1983)",
+   "description": "464 U.S. 16.",
+   "note": "",
+   "bytes": 453604,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/jurisdiction-citizenship-territories/slaughter-house-cases-1873.pdf",
+   "category": "01-case-law/jurisdiction-citizenship-territories",
+   "title": "Slaughter-House Cases (1873)",
+   "description": "83 U.S. 36. State vs. national citizenship.",
+   "note": "",
+   "bytes": 3313570,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/jurisdiction-citizenship-territories/us-v-cruikshank-1876.pdf",
+   "category": "01-case-law/jurisdiction-citizenship-territories",
+   "title": "United States v. Cruikshank (1876)",
+   "description": "92 U.S. 542. Citizenship and the limits of federal power.",
+   "note": "",
+   "bytes": 1033759,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/jurisdiction-citizenship-territories/us-v-ortiz-1975.pdf",
+   "category": "01-case-law/jurisdiction-citizenship-territories",
+   "title": "United States v. Ortiz (1975)",
+   "description": "422 U.S. 891. Border Patrol checkpoint searches.",
+   "note": "",
+   "bytes": 707638,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/liberty-contract-licensing/coppage-v-kansas-1915.pdf",
+   "category": "01-case-law/liberty-contract-licensing",
+   "title": "Coppage v. Kansas (1915)",
+   "description": "236 U.S. 1. Liberty of contract.",
+   "note": "",
+   "bytes": 1342171,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/liberty-contract-licensing/murdock-v-pennsylvania-1943.pdf",
+   "category": "01-case-law/liberty-contract-licensing",
+   "title": "Murdock v. Pennsylvania (1943)",
+   "description": "319 U.S. 105. License taxes on the exercise of a constitutional right.",
+   "note": "",
+   "bytes": 1306487,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/statutory-construction/meese-v-keene-1987.pdf",
+   "category": "01-case-law/statutory-construction",
+   "title": "Meese v. Keene (1987)",
+   "description": "481 U.S. 465. Foreign Agents Registration Act definitions.",
+   "note": "",
+   "bytes": 964597,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/statutory-construction/stenberg-v-carhart-2000.pdf",
+   "category": "01-case-law/statutory-construction",
+   "title": "Stenberg v. Carhart (2000)",
+   "description": "530 U.S. 914.",
+   "note": "",
+   "bytes": 386035,
+   "format": "PDF"
+  },
+  {
+   "path": "01-case-law/wentland-dismissal-order/wentland-v-doe-order-of-dismissal.pdf",
+   "category": "01-case-law/wentland-dismissal-order",
+   "title": "Wentland v. Doe: order of dismissal",
+   "description": "M.D. Fla., Fort Myers Div., No. 2:21-cv-938.",
+   "note": "",
+   "bytes": 139529,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/federal-register/federal-register-2003-05-09-occ-frs-docket-03-08.pdf",
+   "category": "02-treasury-and-irs/federal-register",
+   "title": "Federal Register, May 9, 2003 (Docket 03-08)",
+   "description": "OCC / Federal Reserve rule, 12 CFR parts 21, 208, 211.",
+   "note": "Check relevance to the collection.",
+   "bytes": 240198,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/forms/form-5329-2025.pdf",
+   "category": "02-treasury-and-irs/forms",
+   "title": "Form 5329 (2025)",
+   "description": "Additional Taxes on Qualified Plans (Including IRAs). Downloaded 2026-04-17.",
+   "note": "",
+   "bytes": 111659,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/forms/form-w-4r-2026.pdf",
+   "category": "02-treasury-and-irs/forms",
+   "title": "Form W-4R (2026)",
+   "description": "Withholding Certificate for Nonperiodic Payments and Eligible Rollover Distributions. Downloaded 2026-05-04.",
+   "note": "",
+   "bytes": 85726,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/treasury-decisions/td-1928.pdf",
+   "category": "02-treasury-and-irs/treasury-decisions",
+   "title": "T.D. 1928 (1913)",
+   "description": "Income tax; monthly list returns for coupons and interest orders.",
+   "note": "",
+   "bytes": 5043107,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/treasury-decisions/td-2313.pdf",
+   "category": "02-treasury-and-irs/treasury-decisions",
+   "title": "T.D. 2313 (1916)",
+   "description": "Treasury Decisions, Vol. 18 (1916).",
+   "note": "",
+   "bytes": 35099,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/treasury-decisions/td-2382.pdf",
+   "category": "02-treasury-and-irs/treasury-decisions",
+   "title": "T.D. 2382 (1916)",
+   "description": "Certificate disclosing identity of stock owner.",
+   "note": "",
+   "bytes": 328546,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/treasury-decisions/td-2401-2402.pdf",
+   "category": "02-treasury-and-irs/treasury-decisions",
+   "title": "T.D. 2401 and 2402 (1916)",
+   "description": "Revision of T.D. 2382; nonresident alien owners of stock.",
+   "note": "",
+   "bytes": 11745506,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/treasury-decisions/td-2815-form-1040-for-nonresident-aliens-and-their-agents.pdf",
+   "category": "02-treasury-and-irs/treasury-decisions",
+   "title": "T.D. 2815 (1919)",
+   "description": "Form 1040 for nonresident aliens and their agents. Scan; the first page shown is T.D. 2814.",
+   "note": "",
+   "bytes": 2448685,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/treasury-decisions/td-2988.pdf",
+   "category": "02-treasury-and-irs/treasury-decisions",
+   "title": "T.D. 2988",
+   "description": "Trust income; capital gain and loss.",
+   "note": "",
+   "bytes": 187091,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/treasury-decisions/td-6500.pdf",
+   "category": "02-treasury-and-irs/treasury-decisions",
+   "title": "T.D. 6500",
+   "description": "Regulations excerpt, including 26 CFR 1.6011-1 (returns and records).",
+   "note": "",
+   "bytes": 387267,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/treasury-decisions/td-8734-cumulative-bulletin-1997-44.pdf",
+   "category": "02-treasury-and-irs/treasury-decisions",
+   "title": "T.D. 8734 (Cumulative Bulletin 1997-44)",
+   "description": "Internal Revenue Bulletin issue.",
+   "note": "",
+   "bytes": 1656502,
+   "format": "PDF"
+  },
+  {
+   "path": "02-treasury-and-irs/treasury-decisions/td-8881-corrected.pdf",
+   "category": "02-treasury-and-irs/treasury-decisions",
+   "title": "T.D. 8881, corrected (2001)",
+   "description": "Federal Register, April 6, 2001. NOTE: the pages in this file are about aircraft fire detection, not tax.",
+   "note": "Check whether this is the intended document.",
+   "bytes": 141517,
+   "format": "PDF"
+  },
+  {
+   "path": "03-books-and-compilations/silver-and-liberty.pdf",
+   "category": "03-books-and-compilations",
+   "title": "Silver & Liberty: The American Patriot's Guide",
+   "description": "Compilation 2026, version 1.0. States 'No Copyright; Free to Share'.",
+   "note": "",
+   "bytes": 9009794,
+   "format": "PDF"
+  },
+  {
+   "path": "03-books-and-compilations/american-tax-bible.pdf",
+   "category": "03-books-and-compilations",
+   "title": "The American Tax Bible",
+   "description": "Thomas Freed. 766 pages.",
+   "note": "Copyrighted work; hosted at the repository owner's decision.",
+   "bytes": 18075448,
+   "format": "PDF"
+  },
+  {
+   "path": "03-books-and-compilations/grand-juries/grand-juries-digest-article.pdf",
+   "category": "03-books-and-compilations/grand-juries",
+   "title": "Grand Juries: digest article",
+   "description": "Scanned magazine article.",
+   "note": "Copyrighted work; hosted at the repository owner's decision.",
+   "bytes": 1619871,
+   "format": "PDF"
+  },
+  {
+   "path": "03-books-and-compilations/grand-juries/grand-jury-awake-2022-11-26.pdf",
+   "category": "03-books-and-compilations/grand-juries",
+   "title": "Grand Jury Awake (26 Nov 2022)",
+   "description": "120 pages.",
+   "note": "Copyrighted work; hosted at the repository owner's decision.",
+   "bytes": 3305735,
+   "format": "PDF"
+  },
+  {
+   "path": "03-books-and-compilations/right-to-travel/the-right-to-travel-2009.pdf",
+   "category": "03-books-and-compilations/right-to-travel",
+   "title": "The Right to Travel (December 2009)",
+   "description": "167 pages.",
+   "note": "Copyrighted work; hosted at the repository owner's decision.",
+   "bytes": 987590,
+   "format": "PDF"
+  },
+  {
+   "path": "03-books-and-compilations/right-to-travel/transportation-code-the-law-vs-the-lie-rev-4-excerpt-right-to-travel.pdf",
+   "category": "03-books-and-compilations/right-to-travel",
+   "title": "Transportation Code: The Law vs. The Lie, Rev. 4 (excerpt)",
+   "description": "Section 2.2, the right to travel.",
+   "note": "Copyrighted work; hosted at the repository owner's decision.",
+   "bytes": 143663,
+   "format": "PDF"
+  },
+  {
+   "path": "03-books-and-compilations/the-law-that-never-was/the-law-that-never-was-vol-1-1985.txt",
+   "category": "03-books-and-compilations/the-law-that-never-was",
+   "title": "The Law That Never Was, Vol. 1 (1985)",
+   "description": "Bill Benson and M. J. 'Red' Beckman. Internet Archive OCR text.",
+   "note": "Copyrighted work; hosted at the repository owner's decision.",
+   "bytes": 957684,
+   "format": "TXT"
+  },
+  {
+   "path": "03-books-and-compilations/the-law-that-never-was/the-law-that-never-was-vol-2-1986.txt",
+   "category": "03-books-and-compilations/the-law-that-never-was",
+   "title": "The Law That Never Was, Vol. 2 (1986)",
+   "description": "Bill Benson. Internet Archive OCR text.",
+   "note": "Copyrighted work; hosted at the repository owner's decision.",
+   "bytes": 1145428,
+   "format": "TXT"
+  },
+  {
+   "path": "04-research-papers/addressing-incorrect-beliefs-relating-to-the-income-tax.docx",
+   "category": "04-research-papers",
+   "title": "Addressing incorrect beliefs relating to the income tax",
+   "description": "Who the income tax is imposed upon.",
+   "note": "",
+   "bytes": 25339,
+   "format": "DOCX"
+  },
+  {
+   "path": "04-research-papers/income-tax-reference-material.pdf",
+   "category": "04-research-papers",
+   "title": "Income Tax Reference Material",
+   "description": "Misc RM 26. 19 pages.",
+   "note": "",
+   "bytes": 208664,
+   "format": "PDF"
+  },
+  {
+   "path": "04-research-papers/land-jurisdiction-vs-sea-jurisdiction-2026-11-12.pdf",
+   "category": "04-research-papers",
+   "title": "Land Jurisdiction vs. Sea Jurisdiction",
+   "description": "Investigating 8 U.S.C. 1101(a)(21). Version 1.0, November 12, 2026.",
+   "note": "",
+   "bytes": 94322,
+   "format": "PDF"
+  },
+  {
+   "path": "04-research-papers/nonresident-alien-and-united-states-definitions.pdf",
+   "category": "04-research-papers",
+   "title": "Nonresident Alien & United States Definitions",
+   "description": "According to Tax Truth Educators.",
+   "note": "",
+   "bytes": 119546,
+   "format": "PDF"
+  },
+  {
+   "path": "04-research-papers/political-status-correction-comparison-2026-11-10.pdf",
+   "category": "04-research-papers",
+   "title": "Political Status Correction: Comparison of Methods",
+   "description": "Version 1.0, November 10, 2026.",
+   "note": "",
+   "bytes": 106816,
+   "format": "PDF"
+  },
+  {
+   "path": "05-templates-and-scripts/court-filings/hypothetical-complaint-for-withholding.pdf",
+   "category": "05-templates-and-scripts/court-filings",
+   "title": "Hypothetical sample complaint for withholding",
+   "description": "Pennsylvania Court of Common Pleas form.",
+   "note": "",
+   "bytes": 5367,
+   "format": "PDF"
+  },
+  {
+   "path": "05-templates-and-scripts/court-filings/administrative-remedies-notice-exhaustion.pdf",
+   "category": "05-templates-and-scripts/court-filings",
+   "title": "Notice and demand for administrative referral",
+   "description": "Privilege-related allegations under the UAPA.",
+   "note": "",
+   "bytes": 142636,
+   "format": "PDF"
+  },
+  {
+   "path": "05-templates-and-scripts/court-filings/notice-to-court-of-privilege.docx",
+   "category": "05-templates-and-scripts/court-filings",
+   "title": "Notice to court of 'privilege'",
+   "description": "Tennessee judicial-notice template.",
+   "note": "",
+   "bytes": 19667,
+   "format": "DOCX"
+  },
+  {
+   "path": "05-templates-and-scripts/court-filings/template-motion-dismiss-exhaustion-of-remedies.pdf",
+   "category": "05-templates-and-scripts/court-filings",
+   "title": "Template motion to dismiss: exhaustion of remedies",
+   "description": "Tennessee General Sessions form.",
+   "note": "",
+   "bytes": 122733,
+   "format": "PDF"
+  },
+  {
+   "path": "05-templates-and-scripts/court-filings/traffic-lack-of-subject-matter-letter-and-motion.pdf",
+   "category": "05-templates-and-scripts/court-filings",
+   "title": "Traffic: lack of subject-matter jurisdiction",
+   "description": "Cover letter to a Virginia circuit court clerk plus motion and brief. Case number left blank.",
+   "note": "",
+   "bytes": 269242,
+   "format": "PDF"
+  },
+  {
+   "path": "05-templates-and-scripts/irs-correspondence/due-process-cover-letter-for-2nd-mailing.docx",
+   "category": "05-templates-and-scripts/irs-correspondence",
+   "title": "Due process cover letter for 2nd mailing",
+   "description": "Template.",
+   "note": "",
+   "bytes": 14709,
+   "format": "DOCX"
+  },
+  {
+   "path": "05-templates-and-scripts/irs-correspondence/instructions-for-2nd-mailing.docx",
+   "category": "05-templates-and-scripts/irs-correspondence",
+   "title": "Instructions for 2nd mailing",
+   "description": "Assembly order for the second mailing.",
+   "note": "",
+   "bytes": 20468,
+   "format": "DOCX"
+  },
+  {
+   "path": "05-templates-and-scripts/irs-correspondence/response-to-cp15-letter.docx",
+   "category": "05-templates-and-scripts/irs-correspondence",
+   "title": "Response to CP-15 letter",
+   "description": "Template reply to a 'frivolous' 1040-X notice.",
+   "note": "",
+   "bytes": 14730,
+   "format": "DOCX"
+  },
+  {
+   "path": "05-templates-and-scripts/misc/determination-of-status-and-eligibility-for-exchange-of-labor.pdf",
+   "category": "05-templates-and-scripts/misc",
+   "title": "Determination of status and eligibility for exchange of labor",
+   "description": "One-page template.",
+   "note": "",
+   "bytes": 54624,
+   "format": "PDF"
+  },
+  {
+   "path": "05-templates-and-scripts/traffic-stops/traffic-stop-practice-script-justified.pdf",
+   "category": "05-templates-and-scripts/traffic-stops",
+   "title": "'Transportation' stop practice script (v04.03.2013)",
+   "description": "From Rule of Law Radio.",
+   "note": "Copyrighted work; hosted at the repository owner's decision.",
+   "bytes": 618145,
+   "format": "PDF"
+  },
+  {
+   "path": "05-templates-and-scripts/traffic-stops/traffic-stop-script-2023-02-05.docx",
+   "category": "05-templates-and-scripts/traffic-stops",
+   "title": "Traffic stop script (updated 2023-02-05)",
+   "description": "",
+   "note": "",
+   "bytes": 16087,
+   "format": "DOCX"
+  },
+  {
+   "path": "06-spreadsheets/tax-act-compared.xlsx",
+   "category": "06-spreadsheets",
+   "title": "Tax act compared",
+   "description": "Side-by-side revenue act text, 1917-1919.",
+   "note": "",
+   "bytes": 17544,
+   "format": "XLSX"
+  },
+  {
+   "path": "06-spreadsheets/w-4-formula-updated.xlsx",
+   "category": "06-spreadsheets",
+   "title": "W-4 formula (updated)",
+   "description": "Employer withholding worksheet.",
+   "note": "",
+   "bytes": 11212,
+   "format": "XLSX"
+  },
+  {
+   "path": "06-spreadsheets/w-4-formula-to-zero-out-withholding.xlsx",
+   "category": "06-spreadsheets",
+   "title": "W-4 formula to zero out withholding",
+   "description": "Employer withholding worksheet.",
+   "note": "",
+   "bytes": 15578,
+   "format": "XLSX"
+  }
+ ]
+}
